@@ -1,0 +1,29 @@
+2025-10-26 22:24:38 - INFO - Columns and rows:(8790, 10)
+2025-10-26 22:24:38 - INFO - Cleaning started
+2025-10-26 22:24:38 - INFO - Initially missing:
+show_id            0
+type               0
+title              0
+director        2588
+country          287
+date_added         0
+release_year       0
+rating             0
+duration           0
+listed_in          0
+dtype: int64
+2025-10-26 22:24:38 - INFO - Finally missing:show_id            0
+type               0
+title              0
+director        2588
+country            0
+date_added         0
+release_year       0
+rating             0
+duration           0
+listed_in          0
+dtype: int64
+2025-10-26 22:24:38 - WARNING - Missing values after cleaning:2588
+2025-10-26 22:24:38 - INFO - Cleaning done.
+2025-10-26 22:24:38 - INFO - Analysis and visualization started.
+2025-10-26 22:24:57 - INFO - analysis and visualization done.

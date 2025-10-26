@@ -1,0 +1,49 @@
+===============================================
+Netflix Data Analysis Summary
+===============================================
+
+This analysis explores the Netflix dataset to understand the distribution of content types, 
+release patterns, and genre popularity across years and countries.
+
+-----------------------------------------------
+1. Data Overview
+-----------------------------------------------
+• Dataset shape: (8790 × 10) logged in outputs/log.log  
+• Columns include: show_id, type, title, director, country, date_added, release_year, rating, duration, listed_in  
+• Missing values were minimal; country and date_added fields were cleaned and standardized.
+
+-----------------------------------------------
+2. Key Visualizations
+-----------------------------------------------
+• content_type.png – Comparison of Movies vs TV Shows.
+• movies_and_shows_added_every_year.png – Yearly addition trends by type.
+• countries_by_content.png – Top 10 countries producing the most Netflix content.
+• yearly_content_release.png – Number of content released each year.
+• yearly_content_addition.png – Number of new content added per year.
+• yearly_content_growth.png – Cumulative content growth trend.
+• most_common_ratings.png – Most frequent ratings on Netflix.
+• most_common_genres.png – Top 10 most common genres.
+• director_content_count.png – Top 10 most prolific directors.
+
+-----------------------------------------------
+3. Observed Trends
+-----------------------------------------------
+(Write your insights here, e.g.)
+• Movies outnumber TV Shows by a clear margin.
+• Content additions have accelerated sharply after 2015 and slowed down after 2019.
+• The U.S. dominates Netflix’s catalog, followed by India and the U.K.
+• “TV-MA” and “TV-14” are the most common ratings.
+• International Movies and Dramas appear most frequently.
+
+-----------------------------------------------
+4. Conclusion
+-----------------------------------------------
+This analysis provides a quick yet comprehensive overview of Netflix’s evolving content strategy,
+regional presence, and viewer demographics. The workflow automates data cleaning, logging,
+and chart generation for future datasets.
+
+-----------------------------------------------
+Generated using:
+Python, Pandas, Matplotlib, and Logging module.
+Notebook version: notebooks/netflix_eda.ipynb
+-----------------------------------------------
